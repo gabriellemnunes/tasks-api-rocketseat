@@ -1,0 +1,1 @@
+{"name":"tasks-api","version":"1.0.0","type":"module","scripts":{"start":"node src/server.js","dev":"node --watch src/server.js","test":"node --test","import":"node src/import.js"},"dependencies":{"csv-parse":"^7.0.3"}}
